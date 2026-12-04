@@ -10,6 +10,8 @@ class EditOption extends StatefulWidget {
 }
 
 class _EditOptionState extends State<EditOption> {
+  TextEditingController titlecontroller = TextEditingController();
+  TextEditingController discriptioncontroller = TextEditingController();
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -36,6 +38,7 @@ class _EditOptionState extends State<EditOption> {
               ),
               SizedBox(height: 15),
               TextField(
+                controller: titlecontroller,
                 decoration: InputDecoration(
                   hintText: "Title",
                   filled: true,
@@ -54,6 +57,7 @@ class _EditOptionState extends State<EditOption> {
                   borderRadius: BorderRadius.circular(9),
                 ),
                 child: TextField(
+                  controller: discriptioncontroller,
                   maxLines: 8,
                   decoration: InputDecoration(
                     filled: true,
