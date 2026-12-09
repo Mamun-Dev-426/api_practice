@@ -2,7 +2,6 @@
 import 'package:flutter/material.dart';
 import 'package:api_practice/Authentication/sign_in.dart';
 import 'package:api_practice/Model/task_model.dart';
-
 import '../../Network/task_api.dart';
 import '../../Re-useable/task_card.dart';
 import 'new_task.dart';
